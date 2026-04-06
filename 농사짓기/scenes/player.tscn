@@ -1,0 +1,14 @@
+[gd_scene format=3 uid="uid://cj6naxmqmcwyp"]
+
+[ext_resource type="Texture2D" uid="uid://bl7rppcvdaap1" path="res://assets/New Piskel.png" id="1_3vyb7"]
+[ext_resource type="Script" uid="uid://d0v0y6ew13xiu" path="res://scenes/player.gd" id="1_g2els"]
+
+[node name="Player" type="CharacterBody2D" unique_id=1182540345]
+script = ExtResource("1_g2els")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=257236762]
+
+[node name="NewPiskel" type="Sprite2D" parent="." unique_id=1684382396]
+position = Vector2(324, 202)
+scale = Vector2(7.5, 7.5)
+texture = ExtResource("1_3vyb7")
