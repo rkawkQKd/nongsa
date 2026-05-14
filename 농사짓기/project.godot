@@ -11,15 +11,17 @@ config_version=5
 [application]
 
 config/name="농사짓기"
-run/main_scene="uid://cj6naxmqmcwyp"
+run/main_scene="uid://8pvgin18csp1"
 config/features=PackedStringArray("4.6", "Forward Plus")
 
 [display]
 
 window/size/viewport_width=640
 window/size/viewport_height=360
-window/size/window_width_override=1280
-window/size/window_height_override=720
+window/size/mode=4
+window/size/window_width_override=640
+window/size/window_height_override=360
+window/stretch/mode="viewport"
 
 [input]
 
