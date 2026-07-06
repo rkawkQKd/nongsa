@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://bl7rppcvdaap1"
-path="res://.godot/imported/New Piskel.png-ceb04bbfa6194e168ecb51cd670f4662.ctex"
+uid="uid://dsiyo4kgpb3o2"
+path="res://.godot/imported/house_close.png-09e1a9adf86d6a2f1b52218de9ca34ce.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/New Piskel.png"
-dest_files=["res://.godot/imported/New Piskel.png-ceb04bbfa6194e168ecb51cd670f4662.ctex"]
+source_file="res://assets/house_close.png"
+dest_files=["res://.godot/imported/house_close.png-09e1a9adf86d6a2f1b52218de9ca34ce.ctex"]
 
 [params]
 
