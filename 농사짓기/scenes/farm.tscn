@@ -1,0 +1,24 @@
+[gd_scene format=3 uid="uid://81txxib7jryw"]
+
+[ext_resource type="Script" uid="uid://cqor1wov7mgqb" path="res://scenes/farm.gd" id="1_jjgid"]
+[ext_resource type="Texture2D" uid="uid://cuywv58uodh57" path="res://assets/농경지.png" id="2_k3ns2"]
+[ext_resource type="PackedScene" uid="uid://cj6naxmqmcwyp" path="res://scenes/player.tscn" id="3_7byxm"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_wvhbo"]
+
+[node name="Farm" type="Node2D" unique_id=1231072529]
+script = ExtResource("1_jjgid")
+
+[node name="농경지" type="Sprite2D" parent="." unique_id=957273788]
+position = Vector2(0, -30.000006)
+scale = Vector2(0.44575003, 0.3532187)
+texture = ExtResource("2_k3ns2")
+
+[node name="Node2D" parent="." unique_id=216934375 instance=ExtResource("3_7byxm")]
+position = Vector2(-1, 129)
+
+[node name="ExitArea" type="Area2D" parent="." unique_id=1794687826]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="ExitArea" unique_id=792620651]
+position = Vector2(0, 151)
+shape = SubResource("RectangleShape2D_wvhbo")
