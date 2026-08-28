@@ -6,6 +6,7 @@
 [ext_resource type="PackedScene" uid="uid://cj6naxmqmcwyp" path="res://scenes/player.tscn" id="2_sugp2"]
 [ext_resource type="Texture2D" uid="uid://bfgjk8s43v8nq" path="res://assets/버섯.png" id="5_tefeu"]
 [ext_resource type="Texture2D" uid="uid://cgygeqf7mev52" path="res://assets/배.png" id="6_o6xl0"]
+[ext_resource type="Texture2D" uid="uid://diwjnimn2ohx3" path="res://assets/바다.png" id="6_tipki"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_jyhfs"]
 
@@ -27,6 +28,9 @@ sources/1 = SubResource("TileSetAtlasSource_tbgi4")
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_wvhbo"]
 size = Vector2(24.5, 29)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_j8fcb"]
+size = Vector2(193.60547, 205.12207)
 
 [node name="Main" type="Node2D" unique_id=735934042]
 script = ExtResource("1_jyhfs")
@@ -53,26 +57,57 @@ texture = ExtResource("2_jyhfs")
 position = Vector2(161, -25)
 polygon = PackedVector2Array(12, 0, 18, -11, 19, -23, 45, -23, 45, -10, 51, 0, 66, 0, 66, -6, 135, -6, 135, -65, 142, -65, 132, -129, 131, -142, 115, -142, 115, -130, 43, -130, 32, -139, -9, -105, -9, -61, 0, -67, 0, 1)
 
-[node name="Door" type="Area2D" parent="." unique_id=1349414740]
+[node name="HouseDoor" type="Area2D" parent="." unique_id=1349414740]
 
-[node name="Sprite2D" type="Sprite2D" parent="Door" unique_id=1893964624]
+[node name="Sprite2D" type="Sprite2D" parent="HouseDoor" unique_id=1893964624]
 position = Vector2(0, 1)
 scale = Vector2(1.002, 0.994)
 texture = ExtResource("2_jyhfs")
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="Door" unique_id=1393790162]
+[node name="CollisionShape2D" type="CollisionShape2D" parent="HouseDoor" unique_id=1393790162]
 position = Vector2(193.75, -46.5)
 shape = SubResource("RectangleShape2D_wvhbo")
 
 [node name="Player" parent="." unique_id=216934375 instance=ExtResource("2_sugp2")]
 position = Vector2(191, -40)
 
-[node name="버섯" type="Sprite2D" parent="." unique_id=1737219615]
+[node name="Mushroom" type="Sprite2D" parent="." unique_id=1737219615]
 position = Vector2(6, -85)
 scale = Vector2(0.06748438, 0.071921885)
 texture = ExtResource("5_tefeu")
 
+[node name="StaticBody2D" type="StaticBody2D" parent="Mushroom" unique_id=159882032]
+
+[node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="Mushroom/StaticBody2D" unique_id=566979933]
+polygon = PackedVector2Array(-88.90946, -875.9503, -311.18314, -736.91064, -740.91223, -166.84766, -726.094, 41.711914, -489.00204, 55.615967, -637.1845, 319.79138, -652.00275, 667.39075, -400.0926, 792.5265, -192.63718, 778.62256, -207.45541, 514.447, -103.72771, 375.4073, 177.81894, 403.21527, 237.09192, 750.8146, 444.54733, 667.39075, 592.72974, 486.6391, 607.548, 194.65564, 489.00204, -55.615845, 681.6392, -97.32776, 666.821, -403.2152, 444.54733, -625.67883)
+
+[node name="MushroomDoor" type="Area2D" parent="Mushroom" unique_id=1983460776]
+
+[node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="Mushroom/MushroomDoor" unique_id=1001146]
+polygon = PackedVector2Array(-177.81892, 792.5265, -177.81892, 458.83112, -88.90946, 389.31128, 177.81894, 403.21527, 237.09192, 764.71857)
+
+[node name="PixilFrame0(1)" type="Sprite2D" parent="." unique_id=1730576094]
+position = Vector2(9, 11)
+texture = ExtResource("6_tipki")
+
 [node name="배" type="Sprite2D" parent="." unique_id=350423600]
-position = Vector2(242, 107.99999)
+position = Vector2(241, 109.999985)
 scale = Vector2(0.08840627, 0.087125)
 texture = ExtResource("6_o6xl0")
+
+[node name="StaticBody2D" type="StaticBody2D" parent="배" unique_id=1113552557]
+
+[node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="배/StaticBody2D" unique_id=1285081684]
+polygon = PackedVector2Array(-848.3561, 987.0875, -1029.3387, 539.45496, -814.4219, 68.8667, -791.7991, -263.98834, -90.491455, -332.85492, -101.802734, -654.23224, -192.29419, -677.18774, -192.29419, -849.3542, 373.2766, -952.65405, 1029.3386, -826.3987, 1097.207, 975.60974)
+
+[node name="ShopDoor" type="Area2D" parent="." unique_id=1699440859]
+position = Vector2(241, 109.999985)
+scale = Vector2(0.088406265, 0.087125)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="ShopDoor" unique_id=1130157548]
+position = Vector2(-1108.5188, 149.2111)
+scale = Vector2(0.99999994, 1)
+shape = SubResource("RectangleShape2D_j8fcb")
+
+[connection signal="body_entered" from="Mushroom/MushroomDoor" to="." method="_on_mushroom_door_body_entered"]
+[connection signal="body_entered" from="ShopDoor" to="." method="_on_shop_door_body_entered"]

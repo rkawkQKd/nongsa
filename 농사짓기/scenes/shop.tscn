@@ -1,0 +1,38 @@
+[gd_scene format=3 uid="uid://cjcetootc7wr1"]
+
+[ext_resource type="Script" uid="uid://bsm0q1bnkihcn" path="res://scenes/shop.gd" id="1_032fp"]
+[ext_resource type="Texture2D" uid="uid://clc6rgc7ul0nn" path="res://assets/상점 선택 바닥.png" id="2_2fc2m"]
+[ext_resource type="Texture2D" uid="uid://dx5smsyh4tnjl" path="res://assets/상점 바닥.png" id="3_8r1wq"]
+[ext_resource type="PackedScene" uid="uid://cj6naxmqmcwyp" path="res://scenes/player.tscn" id="4_ajxib"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_j8fcb"]
+
+[node name="Shop" type="Node2D" unique_id=1831412481]
+script = ExtResource("1_032fp")
+
+[node name="상점선택바닥" type="Sprite2D" parent="." unique_id=1225945985]
+position = Vector2(197, 282)
+texture = ExtResource("2_2fc2m")
+
+[node name="상점바닥" type="Sprite2D" parent="." unique_id=1689182743]
+position = Vector2(176, 167.00002)
+scale = Vector2(0.5503906, 0.6756945)
+texture = ExtResource("3_8r1wq")
+
+[node name="StaticBody2D" type="StaticBody2D" parent="." unique_id=1672551174]
+
+[node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="StaticBody2D" unique_id=973206044]
+polygon = PackedVector2Array(351, 45, 0, 45, 0, 289, 353, 289, 352, 307, -27, 308, -17, 31, 351, 28)
+
+[node name="CollisionPolygon2D2" type="CollisionPolygon2D" parent="StaticBody2D" unique_id=1747642223]
+position = Vector2(-288, -1)
+polygon = PackedVector2Array(639, -2, 639, 360, 655, 360, 648, -3)
+
+[node name="ExitDoor" type="Area2D" parent="." unique_id=510363386]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="ExitDoor" unique_id=251339114]
+position = Vector2(23, 172)
+shape = SubResource("RectangleShape2D_j8fcb")
+
+[node name="Node2D" parent="." unique_id=216934375 instance=ExtResource("4_ajxib")]
+position = Vector2(48, 173)

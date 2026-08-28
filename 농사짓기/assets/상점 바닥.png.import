@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://ibv5n2y4kk28"
-path="res://.godot/imported/pixilart-drawing.png-0c626ff6b37c9c0255c4b8d75d3447d7.ctex"
+uid="uid://dx5smsyh4tnjl"
+path="res://.godot/imported/상점 바닥.png-e0ce9e78b05084c715effbad42513b1b.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pixilart-drawing.png"
-dest_files=["res://.godot/imported/pixilart-drawing.png-0c626ff6b37c9c0255c4b8d75d3447d7.ctex"]
+source_file="res://assets/상점 바닥.png"
+dest_files=["res://.godot/imported/상점 바닥.png-e0ce9e78b05084c715effbad42513b1b.ctex"]
 
 [params]
 
