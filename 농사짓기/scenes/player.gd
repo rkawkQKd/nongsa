@@ -13,3 +13,4 @@ func _physics_process(delta):
 	
 	# 3. 실제로 이동시키기! (벽에 부딪히는 것까지 알아서 계산해주는 마법의 함수)
 	move_and_slide()
+ 
