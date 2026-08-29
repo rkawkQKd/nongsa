@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://cuywv58uodh57"
-path="res://.godot/imported/농경지.png-58c497ecff6978306116e8832256df01.ctex"
+uid="uid://bsaqby4ls5anf"
+path="res://.godot/imported/untitled-pixel-art@4x (1).png-6d2f23b363e3d90dd338d96653ca2036.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/농경지.png"
-dest_files=["res://.godot/imported/농경지.png-58c497ecff6978306116e8832256df01.ctex"]
+source_file="res://assets/untitled-pixel-art@4x (1).png"
+dest_files=["res://.godot/imported/untitled-pixel-art@4x (1).png-6d2f23b363e3d90dd338d96653ca2036.ctex"]
 
 [params]
 

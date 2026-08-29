@@ -64,7 +64,7 @@ func _on_shop_door_body_entered(body: Node2D) -> void:
 		# 만약 문 노드 이름이 다르면 노드 이름을 찾지 못해 튕기는 현상을 막아줍니다.
 		var door_node = get_node_or_null("ShopDoor")
 		if door_node:
-			Global.player_spawn_position = door_node.global_position + Vector2(50, 30)
+			Global.player_spawn_position = door_node.global_position + Vector2(-120, 12)
 		else:
 			# 노드를 찾지 못했을 때 플레이어의 현재 위치를 기준으로 스폰 좌표 설정
 			Global.player_spawn_position = body.global_position
