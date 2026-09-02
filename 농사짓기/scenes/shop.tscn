@@ -10,14 +10,15 @@
 [node name="Shop" type="Node2D" unique_id=1831412481]
 script = ExtResource("1_032fp")
 
-[node name="상점선택바닥" type="Sprite2D" parent="." unique_id=1225945985]
-position = Vector2(197, 282)
-texture = ExtResource("2_2fc2m")
-
 [node name="상점바닥" type="Sprite2D" parent="." unique_id=1689182743]
 position = Vector2(176, 167.00002)
 scale = Vector2(0.5503906, 0.6756945)
 texture = ExtResource("3_8r1wq")
+
+[node name="상점선택바닥" type="Sprite2D" parent="." unique_id=1225945985]
+position = Vector2(86, 89.5)
+scale = Vector2(0.7, 0.6333333)
+texture = ExtResource("2_2fc2m")
 
 [node name="StaticBody2D" type="StaticBody2D" parent="." unique_id=1672551174]
 

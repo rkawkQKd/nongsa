@@ -1,7 +1,7 @@
 [gd_scene format=3 uid="uid://81txxib7jryw"]
 
 [ext_resource type="Script" uid="uid://cqor1wov7mgqb" path="res://scenes/farm.gd" id="1_jjgid"]
-[ext_resource type="Texture2D" uid="uid://bsaqby4ls5anf" path="res://assets/untitled-pixel-art@4x (1).png" id="2_jjgid"]
+[ext_resource type="Texture2D" uid="uid://dyyjrewv8sptm" path="res://assets/농경지.png" id="2_jjgid"]
 [ext_resource type="PackedScene" uid="uid://cj6naxmqmcwyp" path="res://scenes/player.tscn" id="3_7byxm"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_wvhbo"]
@@ -9,9 +9,10 @@
 [node name="Farm" type="Node2D" unique_id=1231072529]
 script = ExtResource("1_jjgid")
 
-[node name="UntitledPixelArt_4x(1)" type="Sprite2D" parent="." unique_id=1362798884]
-position = Vector2(-7.6293945e-06, 23)
-scale = Vector2(0.30708337, 0.25706524)
+[node name="농경지" type="Sprite2D" parent="." unique_id=1456761185]
+position = Vector2(-0.99999994, 56.5)
+rotation = 3.1415927
+scale = Vector2(0.22812496, 0.20326088)
 texture = ExtResource("2_jjgid")
 
 [node name="Node2D" parent="." unique_id=216934375 instance=ExtResource("3_7byxm")]

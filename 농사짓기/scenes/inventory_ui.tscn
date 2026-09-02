@@ -1,0 +1,30 @@
+[gd_scene format=3 uid="uid://c8ntyn5n0v3gm"]
+
+[ext_resource type="Script" uid="uid://166tea8sl3p3" path="res://scenes/inventory_ui.gd" id="1_gf3dx"]
+[ext_resource type="Texture2D" uid="uid://3xve5q2mvyn7" path="res://assets/inventory.png" id="2_34y5v"]
+
+[node name="InventoryUI" type="Control" unique_id=2064519293]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_gf3dx")
+
+[node name="Highlight" type="ColorRect" parent="." unique_id=373202828]
+custom_minimum_size = Vector2(50, 40)
+layout_mode = 0
+offset_left = 231.0
+offset_top = 287.0
+offset_right = 285.0
+offset_bottom = 335.5
+
+[node name="InventoryBG" type="TextureRect" parent="." unique_id=2084139575]
+layout_mode = 0
+offset_left = 228.99998
+offset_top = 278.0
+offset_right = 117029.0
+offset_bottom = 33478.0
+scale = Vector2(0.002, 0.002)
+texture = ExtResource("2_34y5v")

@@ -25,6 +25,9 @@ func _ready() -> void:
 	if Global.player_spawn_position != Vector2.ZERO:
 		$Player.global_position = Global.player_spawn_position
 		Global.player_spawn_position = Vector2.ZERO
+		
+	if has_node("MushroomDoor") and not $MushroomDoor.body_entered.is_connected(_on_mushroom_door_body_entered):
+		$MushroomDoor.body_entered.connect(_on_mushroom_door_body_entered)
 
 # Called every frame. 'delta' is the elapsed time since the previous frame.
 func _process(_delta: float) -> void:
@@ -70,3 +73,16 @@ func _on_shop_door_body_entered(body: Node2D) -> void:
 			Global.player_spawn_position = body.global_position
 		
 		get_tree().call_deferred("change_scene_to_file", "res://scenes/shop.tscn")
+
+func _on_mushroom_door_body_entered(body: Node2D) -> void:
+	if body.name == "Player":
+		print("버섯 집 입장!")
+		
+		# Marker2D 지점이 있다면 그 위치를 스폰 좌표로 지정
+		if has_node("MushroomDoor/SpawnPoint"):
+			Global.player_spawn_position = $MushroomDoor/SpawnPoint.global_position
+		else:
+			Global.player_spawn_position = body.global_position + Vector2(0, 10)
+		
+		get_tree().call_deferred("change_scene_to_file", "res://scenes/mushroom_in.tscn")
+		

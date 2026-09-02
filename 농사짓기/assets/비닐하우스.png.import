@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://bsaqby4ls5anf"
-path="res://.godot/imported/untitled-pixel-art@4x (1).png-6d2f23b363e3d90dd338d96653ca2036.ctex"
+path="res://.godot/imported/비닐하우스.png-6c2a08c8cea98e47c34beb6bf2b1a5b9.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/untitled-pixel-art@4x (1).png"
-dest_files=["res://.godot/imported/untitled-pixel-art@4x (1).png-6d2f23b363e3d90dd338d96653ca2036.ctex"]
+source_file="res://assets/비닐하우스.png"
+dest_files=["res://.godot/imported/비닐하우스.png-6c2a08c8cea98e47c34beb6bf2b1a5b9.ctex"]
 
 [params]
 
