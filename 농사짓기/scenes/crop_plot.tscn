@@ -1,0 +1,21 @@
+[gd_scene format=3 uid="uid://cqsh74v7u55ut"]
+
+[ext_resource type="Script" uid="uid://clo6djyibjrr6" path="res://scenes/crop_plot.gd" id="1_ueotk"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_wvhbo"]
+size = Vector2(30.5, 20.375)
+
+[node name="CropPlot" type="Area2D" unique_id=914193785]
+script = ExtResource("1_ueotk")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1808243720]
+scale = Vector2(0.76, 0.76)
+shape = SubResource("RectangleShape2D_wvhbo")
+
+[node name="TreeSprite" type="Sprite2D" parent="." unique_id=417634964]
+
+[node name="FruitSprite" type="Sprite2D" parent="." unique_id=98781481]
+
+[node name="Timer" type="Timer" parent="." unique_id=1987325305]
+wait_time = 5.0
+one_shot = true

@@ -19,7 +19,7 @@ func _on_exit_area_body_entered(body: Node2D) -> void:
 		print("탈출 시도 중!") # <-- 추가해서 출력창에 글자가 뜨는지 확인!
 		# [핵심] 메인 맵으로 돌아갔을 때 플레이어가 서 있을 좌표를 기억합니다.
 		# (일단 테스트용으로 X: 500, Y: 400 근처로 설정해 둡니다. 나중에 원하는 좌표로 수정 가능!)
-		Global.player_spawn_position = Vector2(-140, -15) 
+		Global.player_spawn_position = Vector2(170, 140) 
 		
 		# 안전하게 메인 맵으로 이동
 		get_tree().call_deferred("change_scene_to_file","res://scenes/main.tscn")

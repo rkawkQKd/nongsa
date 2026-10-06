@@ -133,6 +133,7 @@ position = Vector2(193, -41)
 polygon = PackedVector2Array(331, -163, 332, 193, -312, 192, -312, -164, 330, -164, 310, -205, -338, -191, -331, 224, 371, 214, 358, -162)
 
 [node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=635129716]
+visible = false
 
 [node name="InventoryUI" parent="CanvasLayer" unique_id=2064519293 instance=ExtResource("10_choun")]
 offset_left = -14.0

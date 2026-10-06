@@ -28,3 +28,40 @@ offset_right = 117029.0
 offset_bottom = 33478.0
 scale = Vector2(0.002, 0.002)
 texture = ExtResource("2_34y5v")
+
+[node name="Slot0" type="TextureRect" parent="InventoryBG" unique_id=54212695]
+layout_mode = 0
+offset_left = 3000.0078
+offset_top = 6000.0
+offset_right = 26000.0
+offset_bottom = 27000.0
+
+[node name="Slot1" type="TextureRect" parent="InventoryBG" unique_id=1920780098]
+layout_mode = 0
+offset_left = 28500.006
+offset_top = 6000.0
+offset_right = 51500.0
+offset_bottom = 27000.0
+
+[node name="Slot2" type="TextureRect" parent="InventoryBG" unique_id=473464808]
+layout_mode = 0
+offset_left = 54500.004
+offset_top = 6000.0
+offset_right = 77500.0
+offset_bottom = 27000.0
+
+[node name="Slot3" type="TextureRect" parent="InventoryBG" unique_id=806441607]
+layout_mode = 0
+offset_left = 80500.0
+offset_top = 6000.0
+offset_right = 103500.0
+offset_bottom = 27000.0
+
+[node name="GoldLabel" type="Label" parent="." unique_id=765840071]
+layout_mode = 1
+anchors_preset = 1
+anchor_left = 1.0
+anchor_right = 1.0
+offset_left = -121.0
+offset_bottom = 27.0
+grow_horizontal = 0

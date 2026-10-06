@@ -1,34 +1,32 @@
 [gd_scene format=3 uid="uid://l5jsc77gjj17"]
 
 [ext_resource type="Script" uid="uid://c0mtam6l75ep2" path="res://scenes/mushroom_in.gd" id="1_a06ib"]
-[ext_resource type="Texture2D" uid="uid://cpfqhgif0wbbx" path="res://assets/가게.png" id="2_rj33k"]
-[ext_resource type="PackedScene" uid="uid://cj6naxmqmcwyp" path="res://scenes/player.tscn" id="3_rj33k"]
-
-[sub_resource type="RectangleShape2D" id="RectangleShape2D_wvhbo"]
+[ext_resource type="Texture2D" uid="uid://btf2gonrv7xua" path="res://assets/pixil-frame-0.png" id="2_a06ib"]
 
 [node name="MushroomIn" type="Node2D" unique_id=1134414429]
 script = ExtResource("1_a06ib")
 
-[node name="가게" type="Sprite2D" parent="." unique_id=224554592]
-position = Vector2(148, 96)
-scale = Vector2(0.5576923, 0.56111115)
-texture = ExtResource("2_rj33k")
+[node name="Background" type="Sprite2D" parent="." unique_id=2057105362]
+position = Vector2(322.00003, 180.00002)
+scale = Vector2(6, 5.5166664)
+texture = ExtResource("2_a06ib")
 
-[node name="ExitDoor" type="Area2D" parent="." unique_id=1719544537]
+[node name="Orders" type="Node2D" parent="." unique_id=1276641387]
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="ExitDoor" unique_id=629442009]
-position = Vector2(146, 193)
-shape = SubResource("RectangleShape2D_wvhbo")
+[node name="OrderButton1" type="TextureButton" parent="Orders" unique_id=2096362528]
+offset_left = 118.0
+offset_top = 33.0
+offset_right = 225.0
+offset_bottom = 96.0
 
-[node name="Node2D" parent="." unique_id=216934375 instance=ExtResource("3_rj33k")]
-position = Vector2(145, 171)
+[node name="OrderButton2" type="TextureButton" parent="Orders" unique_id=1431306388]
+offset_left = 269.0
+offset_top = 33.0
+offset_right = 376.0
+offset_bottom = 96.0
 
-[node name="Desk" type="StaticBody2D" parent="." unique_id=147257334]
-
-[node name="CollisionPolygon2D2" type="CollisionPolygon2D" parent="Desk" unique_id=1667224182]
-polygon = PackedVector2Array(40, 32, 40, 88, 58, 88, 59, 69, 184, 68, 184, 87, 204, 88, 203, 32)
-
-[node name="Table" type="StaticBody2D" parent="." unique_id=1735496230]
-
-[node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="Table" unique_id=567287172]
-polygon = PackedVector2Array(34, 106, 73, 94, 112, 102, 116, 125, 88, 137, 89, 159, 57, 158, 60, 137, 36, 130)
+[node name="OrderButton3" type="TextureButton" parent="Orders" unique_id=845930285]
+offset_left = 419.0
+offset_top = 33.0
+offset_right = 526.0
+offset_bottom = 96.0

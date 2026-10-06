@@ -3,7 +3,12 @@
 [ext_resource type="Script" uid="uid://bsm0q1bnkihcn" path="res://scenes/shop.gd" id="1_032fp"]
 [ext_resource type="Texture2D" uid="uid://clc6rgc7ul0nn" path="res://assets/상점 선택 바닥.png" id="2_2fc2m"]
 [ext_resource type="Texture2D" uid="uid://dx5smsyh4tnjl" path="res://assets/상점 바닥.png" id="3_8r1wq"]
+[ext_resource type="Script" uid="uid://cwm3pqbl0rjus" path="res://scenes/seed_buy_area.gd" id="4_8r1wq"]
 [ext_resource type="PackedScene" uid="uid://cj6naxmqmcwyp" path="res://scenes/player.tscn" id="4_ajxib"]
+[ext_resource type="Texture2D" uid="uid://yirr5yppqk5m" path="res://assets/blueberry_seed.png" id="5_2fc2m"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_wvhbo"]
+size = Vector2(100, 30.000015)
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_j8fcb"]
 
@@ -15,10 +20,18 @@ position = Vector2(176, 167.00002)
 scale = Vector2(0.5503906, 0.6756945)
 texture = ExtResource("3_8r1wq")
 
-[node name="상점선택바닥" type="Sprite2D" parent="." unique_id=1225945985]
+[node name="Seed_Buy" type="Sprite2D" parent="." unique_id=1225945985]
 position = Vector2(86, 89.5)
 scale = Vector2(0.7, 0.6333333)
 texture = ExtResource("2_2fc2m")
+
+[node name="SeedBuyArea" type="Area2D" parent="Seed_Buy" unique_id=1781568855]
+script = ExtResource("4_8r1wq")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Seed_Buy/SeedBuyArea" unique_id=917787608]
+position = Vector2(1.5258789e-05, 0)
+scale = Vector2(0.9999998, 0.9999999)
+shape = SubResource("RectangleShape2D_wvhbo")
 
 [node name="StaticBody2D" type="StaticBody2D" parent="." unique_id=1672551174]
 
@@ -35,5 +48,9 @@ polygon = PackedVector2Array(639, -2, 639, 360, 655, 360, 648, -3)
 position = Vector2(23, 172)
 shape = SubResource("RectangleShape2D_j8fcb")
 
-[node name="Node2D" parent="." unique_id=216934375 instance=ExtResource("4_ajxib")]
+[node name="BlueberrySeed" type="Sprite2D" parent="." unique_id=1969575420]
+position = Vector2(84, 78)
+texture = ExtResource("5_2fc2m")
+
+[node name="Player" parent="." unique_id=216934375 instance=ExtResource("4_ajxib")]
 position = Vector2(48, 173)

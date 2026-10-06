@@ -2,11 +2,12 @@
 
 [ext_resource type="Script" uid="uid://d0v0y6ew13xiu" path="res://scenes/player.gd" id="1_g2els"]
 [ext_resource type="Texture2D" uid="uid://bnv7dsdwknlv5" path="res://assets/player_test.png" id="2_g2els"]
+[ext_resource type="PackedScene" uid="uid://c8ntyn5n0v3gm" path="res://scenes/inventory_ui.tscn" id="3_qhqgy"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_3vyb7"]
 size = Vector2(15, 16)
 
-[node name="Node2D" type="CharacterBody2D" unique_id=216934375]
+[node name="Player" type="CharacterBody2D" unique_id=216934375]
 
 [node name="Player" type="CharacterBody2D" parent="." unique_id=8016997]
 script = ExtResource("1_g2els")
@@ -19,3 +20,7 @@ position = Vector2(0.5, -1)
 shape = SubResource("RectangleShape2D_3vyb7")
 
 [node name="Camera2D" type="Camera2D" parent="Player" unique_id=24587745]
+
+[node name="CanvasLayer" type="CanvasLayer" parent="Player" unique_id=1868790900]
+
+[node name="InventoryUI" parent="Player/CanvasLayer" unique_id=2064519293 instance=ExtResource("3_qhqgy")]
