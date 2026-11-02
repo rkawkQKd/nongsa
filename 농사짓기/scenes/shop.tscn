@@ -6,6 +6,8 @@
 [ext_resource type="Script" uid="uid://cwm3pqbl0rjus" path="res://scenes/seed_buy_area.gd" id="4_8r1wq"]
 [ext_resource type="PackedScene" uid="uid://cj6naxmqmcwyp" path="res://scenes/player.tscn" id="4_ajxib"]
 [ext_resource type="Texture2D" uid="uid://yirr5yppqk5m" path="res://assets/blueberry_seed.png" id="5_2fc2m"]
+[ext_resource type="Texture2D" uid="uid://btf2gonrv7xua" path="res://assets/lemon_seed.png" id="6_y6sft"]
+[ext_resource type="Texture2D" uid="uid://bc5a5wvyhv6k" path="res://assets/apple_seed.png" id="7_m4ofw"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_wvhbo"]
 size = Vector2(100, 30.000015)
@@ -20,15 +22,43 @@ position = Vector2(176, 167.00002)
 scale = Vector2(0.5503906, 0.6756945)
 texture = ExtResource("3_8r1wq")
 
-[node name="Seed_Buy" type="Sprite2D" parent="." unique_id=1225945985]
+[node name="Blueberry_Seed_Buy_Area" type="Sprite2D" parent="." unique_id=1225945985]
 position = Vector2(86, 89.5)
 scale = Vector2(0.7, 0.6333333)
 texture = ExtResource("2_2fc2m")
 
-[node name="SeedBuyArea" type="Area2D" parent="Seed_Buy" unique_id=1781568855]
+[node name="SeedBuyArea" type="Area2D" parent="Blueberry_Seed_Buy_Area" unique_id=1781568855]
 script = ExtResource("4_8r1wq")
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="Seed_Buy/SeedBuyArea" unique_id=917787608]
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Blueberry_Seed_Buy_Area/SeedBuyArea" unique_id=917787608]
+position = Vector2(1.5258789e-05, 0)
+scale = Vector2(0.9999998, 0.9999999)
+shape = SubResource("RectangleShape2D_wvhbo")
+
+[node name="Lemon_Seed_Buy_Area" type="Sprite2D" parent="." unique_id=501205866]
+position = Vector2(236, 89.5)
+scale = Vector2(0.7, 0.6333333)
+texture = ExtResource("2_2fc2m")
+
+[node name="SeedBuyArea" type="Area2D" parent="Lemon_Seed_Buy_Area" unique_id=1114662355]
+script = ExtResource("4_8r1wq")
+seed_id = "lemon_seed"
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Lemon_Seed_Buy_Area/SeedBuyArea" unique_id=665340575]
+position = Vector2(1.5258789e-05, 0)
+scale = Vector2(0.9999998, 0.9999999)
+shape = SubResource("RectangleShape2D_wvhbo")
+
+[node name="Apple_Seed_Buy_Area" type="Sprite2D" parent="." unique_id=1133444811]
+position = Vector2(161.00002, 139.5)
+scale = Vector2(0.7, 0.6333333)
+texture = ExtResource("2_2fc2m")
+
+[node name="SeedBuyArea" type="Area2D" parent="Apple_Seed_Buy_Area" unique_id=1496663126]
+script = ExtResource("4_8r1wq")
+seed_id = "apple_seed"
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Apple_Seed_Buy_Area/SeedBuyArea" unique_id=930606511]
 position = Vector2(1.5258789e-05, 0)
 scale = Vector2(0.9999998, 0.9999999)
 shape = SubResource("RectangleShape2D_wvhbo")
@@ -51,6 +81,14 @@ shape = SubResource("RectangleShape2D_j8fcb")
 [node name="BlueberrySeed" type="Sprite2D" parent="." unique_id=1969575420]
 position = Vector2(84, 78)
 texture = ExtResource("5_2fc2m")
+
+[node name="LemonSeed" type="Sprite2D" parent="." unique_id=1480321558]
+position = Vector2(235, 78)
+texture = ExtResource("6_y6sft")
+
+[node name="AppleSeed" type="Sprite2D" parent="." unique_id=236236272]
+position = Vector2(160, 128)
+texture = ExtResource("7_m4ofw")
 
 [node name="Player" parent="." unique_id=216934375 instance=ExtResource("4_ajxib")]
 position = Vector2(48, 173)

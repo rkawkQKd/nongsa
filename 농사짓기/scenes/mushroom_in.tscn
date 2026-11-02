@@ -1,7 +1,7 @@
 [gd_scene format=3 uid="uid://l5jsc77gjj17"]
 
 [ext_resource type="Script" uid="uid://c0mtam6l75ep2" path="res://scenes/mushroom_in.gd" id="1_a06ib"]
-[ext_resource type="Texture2D" uid="uid://btf2gonrv7xua" path="res://assets/pixil-frame-0.png" id="2_a06ib"]
+[ext_resource type="Texture2D" uid="uid://btf2gonrv7xua" path="res://assets/lemon_seed.png" id="2_a06ib"]
 
 [node name="MushroomIn" type="Node2D" unique_id=1134414429]
 script = ExtResource("1_a06ib")

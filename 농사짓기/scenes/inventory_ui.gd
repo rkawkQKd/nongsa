@@ -11,9 +11,6 @@ extends Control
 	$InventoryBG/Slot3
 ]
 
-# 이미지 사전 로드
-var img_blueberry_seed = preload("res://assets/blueberry_seed.png")
-var img_blueberry_fruit = preload("res://assets/blueberry.png") # 💡 수확한 블루베리 열매 이미지 추가
 
 var selected_index: int = 0
 
@@ -51,10 +48,8 @@ func update_inventory_visuals() -> void:
 	for i in range(4):
 		if slots[i]:
 			var item_name = Global.inventory[i]
-			
-			if item_name == "blueberry_seed":
-				slots[i].texture = img_blueberry_seed
-			elif item_name == "blueberry": # 💡 수확한 블루베리 열매 띄우기
-				slots[i].texture = img_blueberry_fruit
+
+			if item_name != null and Global.ITEM_ICONS.has(item_name):
+				slots[i].texture = load(Global.ITEM_ICONS[item_name])
 			else:
 				slots[i].texture = null
